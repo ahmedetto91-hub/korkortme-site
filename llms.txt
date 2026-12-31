@@ -1,0 +1,50 @@
+# KörkortMe
+
+> KörkortMe is an independent practice app for the Swedish category B driving licence theory test (teoriprovet, kunskapsprov B at Trafikverket). It runs on iPhone, iPad and Android and is made by Smartevo AB in Sweden.
+
+KörkortMe är en fristående övningsapp för teoriprovet för B-körkort, för iPhone, iPad och Android.
+
+## Facts about the app
+
+- Content: 1,100+ theory questions, many with real photos and dashcam clips from Swedish roads, and all 264 Swedish road signs. Every answer has an explanation and the source of the rule.
+- Practice tests: 70 questions in 50 minutes, with results in the same five areas as Trafikverket's test.
+- Languages: Swedish, English, Arabic and Farsi (Persian). In the other languages a question can be shown in Swedish.
+- Free: the first five lessons, one full practice test and all road signs to look up. No ads and no account.
+- Premium: every lesson and question and unlimited practice tests, 169 kr for 3 months or 299 kr for 12 months (prices in Sweden, paid in the app store). One payment, no automatic renewal.
+- Independence: not connected to Trafikverket, Transportstyrelsen or any other authority. The real test is booked with Trafikverket.
+
+## Facts about the Swedish B theory test
+
+- 70 questions, of which 5 are trial questions that do not count. Time: 50 minutes. Pass mark: 52 of 65 points. Source: https://www.trafikverket.se/korkort/korkortsprov/personbil-och-latt-lastbil/kunskapsprov-b/
+- Fee: 420 kr in the daytime, 520 kr after 18:00 and at weekends. Source: https://www.trafikverket.se/korkort/priser/
+- Tests passed on or after 19 August 2026 are valid for one year. Source: https://www.transportstyrelsen.se/sv/om-oss/pressrum/nyhetsarkiv/2026/korkortsprovet-giltigt-i-ett-ar/
+- The test can be taken in 15 languages besides Swedish, including English, Arabic and Persian, with a switch to Swedish during the test. Source: https://www.trafikverket.se/korkort/korkortsprov/personbil-och-latt-lastbil/teoriprovet-pa-annat-sprak/
+
+## Download
+
+- [App Store](https://apps.apple.com/se/app/k%C3%B6rkortme-k%C3%B6rkort-teori/id6818624249): KörkortMe for iPhone and iPad
+- [Google Play](https://play.google.com/store/apps/details?id=se.korkortme.app): KörkortMe for Android
+
+## Pages in Swedish
+
+- [Startsida](https://korkortme.se/): om appen, med vanliga frågor
+- [Teoriprovet för B-körkort](https://korkortme.se/teoriprovet/): frågor, tid, godkänt, pris, giltighetstid och språk, med källor
+- [Alla svenska vägmärken](https://korkortme.se/vagmarken/): 264 vägmärken med bild, förklaring och text ur vägmärkesförordningen, en sida per märke
+
+## Pages in English
+
+- [Start page](https://korkortme.se/en/): about the app, with questions and answers
+- [The Swedish theory test](https://korkortme.se/en/theory-test/): questions, time, pass mark, price, validity and languages, with sources
+- [All Swedish road signs](https://korkortme.se/en/road-signs/): 264 signs with picture, meaning and Swedish name, one page per sign
+
+## Pages in Arabic and Farsi
+
+- [الاختبار النظري السويدي بالعربية](https://korkortme.se/ar/): the Swedish theory test explained in Arabic
+- [آزمون تئوری سوئد به فارسی](https://korkortme.se/fa/): the Swedish theory test explained in Farsi
+
+## Optional
+
+- [Support](https://korkortme.se/en/support.html): help and contact, info@smartevo.nu
+- [Privacy policy](https://korkortme.se/en/privacy.html)
+- [Terms](https://korkortme.se/en/terms.html)
+- [Sitemap](https://korkortme.se/sitemap.xml)
